@@ -1,0 +1,13 @@
+{
+  "name": "cypress-ui-cucumber-framework",
+  "version": "1.0.0",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^22.2.0",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.5",
+    "cypress": "^13.17.0",
+    "webpack": "^5.101.0"
+  },
+  "scripts": {
+    "test:happy": "cypress run --env TAGS='@HappyPath'"
+  }
+}
