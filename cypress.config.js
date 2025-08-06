@@ -15,7 +15,10 @@ module.exports = defineConfig({
 
       return config;
     },
+    video: true,
+    videosFolder: 'cypress/videos',
     specPattern: "cypress/e2e/**/*.feature",
     supportFile: false
   }
+  
 });
